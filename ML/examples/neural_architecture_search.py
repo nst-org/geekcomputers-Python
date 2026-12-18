@@ -10,6 +10,7 @@ from src.python.neuralforge.config import Config
 
 def main():
     config = Config()
+    config.device = "cuda" if torch.cuda.is_available() else "cpu"
     config.nas_enabled = True
     config.nas_population_size = 15
     config.nas_generations = 20
