@@ -24,7 +24,12 @@ def introduction() -> None:
     """Print game introduction."""
     print("Welcome to Tic Tac Toe!")
     print("Player is X, Computer is O.")
-    print("Board positions 1-9 (bottom-left to top-right).")
+    print("Board positions 1-9:")
+    print("  7 | 8 | 9 ")
+    print("-------------")
+    print("  4 | 5 | 6 ")
+    print("-------------")
+    print("  1 | 2 | 3 ")
 
 
 def draw_board(board: List[str]) -> None:
