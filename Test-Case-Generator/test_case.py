@@ -4,6 +4,22 @@
 #  _________________________________________________ ###
 #  _________________________________________________ ###
 
+"""Tkinter GUI tool for generating random competitive-programming test cases.
+
+Supports 10 input formats (arrays, pairs, matrices, and custom strings) and
+displays the output in a text box with a Copy-to-clipboard button.
+
+Run from the repository root (requires Python's built-in tkinter module):
+    python3 Test-Case-Generator/test_case.py
+
+Example output (Type 1: T test cases with array size n and n integers):
+    2
+    3
+    4 9 1
+    2
+    7 5
+"""
+
 from tkinter import *
 from random import randint, choices
 import webbrowser
