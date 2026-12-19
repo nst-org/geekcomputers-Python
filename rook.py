@@ -18,7 +18,7 @@ while len(queue) > 0:
         print(point[2] + 1)
         break
     current = point[2] + 1
-    if point not in taken and visited[point[0]][point[1]] == 0:
+    if [point[0], point[1]] not in taken and visited[point[0]][point[1]] == 0:
         visited[point[0]][point[1]] = current
         for i in range(point[0], -1, -1):
             if [i, point[1]] in taken:
