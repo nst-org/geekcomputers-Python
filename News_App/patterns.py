@@ -1,3 +1,19 @@
+"""Lookup dictionaries for candlestick patterns and NSE stock tickers.
+
+- ``patterns``: Maps TA-Lib candlestick pattern codes (e.g. ``"CDLHAMMER"``)
+  to human-readable pattern names.
+- ``Company_Name``: Maps index and NSE company names to Yahoo Finance ticker
+  symbols, used by ``Newsapp.py`` to fetch stock news.
+
+Example:
+    >>> from patterns import Company_Name, patterns
+    >>> patterns["CDLHAMMER"]
+    'Hammer'
+    >>> Company_Name["NIFTY 50"]
+    '^NSEI'
+"""
+
+# TA-Lib candlestick pattern identifiers mapped to readable names
 patterns = {
     "CDLHARAMI": "Harami Pattern",
     "CDLHARAMICROSS": "Harami Cross Pattern",
@@ -62,6 +78,7 @@ patterns = {
     "CDLXSIDEGAP3METHODS": "Upside/Downside Gap Three Methods",
 }
 
+# Index and NSE company names mapped to Yahoo Finance ticker symbols
 Company_Name = {
     "NIFTY 50": "^NSEI",
     "NIFTY BANK": "^NSEBANK",
