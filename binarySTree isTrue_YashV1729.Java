@@ -25,14 +25,14 @@ public class BinaryTree
 
 	/* returns true if given search tree is binary 
 	search tree (efficient version) */
-	boolean isBST() { 
-		return isBSTUtil(root, Integer.MIN_VALUE, 
-							Integer.MAX_VALUE); 
+	boolean isBST() {
+		return isBSTUtil(root, Long.MIN_VALUE,
+							Long.MAX_VALUE);
 	} 
 
 	/* Returns true if the given tree is a BST and its 
 	values are >= min and <= max. */
-	boolean isBSTUtil(Node node, int min, int max) 
+	boolean isBSTUtil(Node node, long min, long max)
 	{ 
 		/* an empty tree is BST */
 		if (node == null) 
@@ -45,8 +45,8 @@ public class BinaryTree
 		/* otherwise check the subtrees recursively 
 		tightening the min/max constraints */
 		// Allow only distinct values 
-		return (isBSTUtil(node.left, min, node.data-1) && 
-				isBSTUtil(node.right, node.data+1, max)); 
+		return (isBSTUtil(node.left, min, (long) node.data - 1) &&
+				isBSTUtil(node.right, (long) node.data + 1, max));
 	} 
 
 	/* Driver program to test above functions */
@@ -64,4 +64,4 @@ public class BinaryTree
 		else
 			System.out.println("Not a BST"); 
 	} 
-} 
+}
