@@ -293,9 +293,10 @@ We welcome contributions from the community!
 
 **🚀 Quick Contribution Guide:**
 
-1. **Fork** the repository
+1. **Fork** the repository by clicking the **Fork** button at the top right of the [repository page](https://github.com/AadityaPanda/Street_Fighter), then clone your fork
    ```bash
-   git fork https://github.com/AadityaPanda/Street_Fighter.git
+   git clone https://github.com/YOUR-USERNAME/Street_Fighter.git
+   cd Street_Fighter
    ```
 
 2. **Create** a feature branch
