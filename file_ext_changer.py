@@ -7,6 +7,15 @@ import hashlib
 
 
 def chxten_(files, xten):
+    """Build new filenames from lists of filenames and extensions.
+
+    Include the leading dot in each extension. One extension applies to all
+    filenames. Changing an extension does not convert the file contents.
+
+    Example:
+        >>> chxten_(["notes.txt", "report.txt"], [".md"])
+        ['notes.md', 'report.md']
+    """
     chfile = []
     for file in files:
         ch_file = file.split(".")
