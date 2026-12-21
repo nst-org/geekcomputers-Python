@@ -25,13 +25,13 @@ def message():
     confirmation_label.config(text="Message Sent!")
 
 
+# Canvas widget
+canvas = tk.Canvas(window, width=800, height=750)
+canvas.pack(fill="both", expand=True)
+
 try:
     # Load the background image
     bg_img = Image.open(r"D:\Downloads\img2.png")
-
-    # Canvas widget
-    canvas = tk.Canvas(window, width=800, height=750)
-    canvas.pack(fill="both", expand=True)
 
     #  background image to the Canvas
     bg_photo = ImageTk.PhotoImage(bg_img)
